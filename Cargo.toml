@@ -33,11 +33,11 @@ gpui-component-macros = { path = "crates/macros", version = "0.5.1" }
 gpui-component-assets = { path = "crates/assets", version = "0.5.1" }
 story = { path = "crates/story" }
 
-gpui = { git = "https://github.com/JayhaShf/zed.git", rev = "1b324bfa283f90b1b0aa6e6761bccbd168a956d4" }
-gpui_platform = { git = "https://github.com/JayhaShf/zed.git", rev = "1b324bfa283f90b1b0aa6e6761bccbd168a956d4", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
-gpui_web = { git = "https://github.com/JayhaShf/zed.git", rev = "1b324bfa283f90b1b0aa6e6761bccbd168a956d4" }
-gpui_macros = { git = "https://github.com/JayhaShf/zed.git", rev = "1b324bfa283f90b1b0aa6e6761bccbd168a956d4" }
-reqwest_client = { git = "https://github.com/JayhaShf/zed.git", rev = "1b324bfa283f90b1b0aa6e6761bccbd168a956d4" }
+gpui = { git = "https://github.com/JayhaShf/zed.git", rev = "8c555982deb9bfe7451ee40c4e393e048da98068" }
+gpui_platform = { git = "https://github.com/JayhaShf/zed.git", rev = "8c555982deb9bfe7451ee40c4e393e048da98068", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
+gpui_web = { git = "https://github.com/JayhaShf/zed.git", rev = "8c555982deb9bfe7451ee40c4e393e048da98068" }
+gpui_macros = { git = "https://github.com/JayhaShf/zed.git", rev = "8c555982deb9bfe7451ee40c4e393e048da98068" }
+reqwest_client = { git = "https://github.com/JayhaShf/zed.git", rev = "8c555982deb9bfe7451ee40c4e393e048da98068" }
 sum-tree = { version = "0.2.0", package = "zed-sum-tree" }
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-native-roots"] }
 
